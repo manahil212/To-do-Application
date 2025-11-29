@@ -1,0 +1,161 @@
+body{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin: 150px;
+    align-content: center;
+    background-image: url(image/background.jpg);
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
+.edit-btn i {
+    font-size: 18px;
+    color: rgb(3, 147, 147);
+
+}
+.delete-btn i {
+color:darkcyan;
+    font-size: 18px;
+
+}
+
+
+
+.edit-btn,
+.delete-btn {
+  margin-left: 0px;
+  background-color: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s ease, color 0.2s ease;
+  background-color: bisque;
+  border-radius: 50%;
+  padding: 10px;
+  gap: 20px;
+}
+.edit-btn :hover,
+.delete-btn :hover {
+  transform: scale(1.2); 
+  color: #ff8800; 
+}
+
+h1{
+    text-align: center;
+    color: ivory;
+    text-shadow: 2px 3px 4px rgb(248, 244, 244);
+    font-size: 80px;
+    margin-top: 0;
+    font-style: italic;
+}
+.input-area{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 8px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.container{
+    justify-content: center;
+    border: 1px solid white;
+    align-items: center;
+    background: rgb(0, 0,0,0.5);
+    border-radius: 15px;
+    outline: none;
+    width: 800px;
+    min-height: 300px;
+    padding: 20px;
+    margin: 80px auto;
+    box-shadow: 0 0 15px rgba(255,255,255,0.2);
+}
+.input-area input{
+    width: 90%;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+    display: flex;
+}
+.input-area input ::placeholder{
+    color: rgba(255,255,255,0.6);
+}.input-area button{
+    background-color: #00ffcc;
+    border: none;
+    color: black;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+ul{
+    list-style: none;
+    margin-top: 20px;
+    padding: 0;
+    text-align: center;
+}
+li{
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: blanchedalmond;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    padding: 10px 12px;
+    
+}
+#addbtn{
+     background-color:  bisque;
+    border: none;
+    font-weight: bolder;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0,3s;
+    padding: 9px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+#addbtn:hover{
+    background-color: rgb(84, 181, 223);
+    color: rgb(238, 224, 128);
+}
+ 
+.task-buttons {
+  display: flex;
+  gap: 20px;       /* space between buttons */
+  margin-left: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  
+}
+ @media  (max-width: 480px){
+   
+    .input-area{
+        flex-direction: column;
+    }
+    .input-area input,
+    .input-area button {
+        width: 100%;
+    }
+    .h1{
+        font-size: 50px;
+    }
+} 
